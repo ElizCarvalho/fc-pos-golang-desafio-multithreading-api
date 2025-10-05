@@ -4,7 +4,6 @@ import (
 	"net/http"
 	"os"
 	"regexp"
-	"time"
 )
 
 const (
@@ -14,15 +13,12 @@ const (
 	defaultBrasilAPIURL = "https://brasilapi.com.br/api/cep/v1"
 	defaultViaCEPURL    = "http://viacep.com.br/ws"
 
-	httpClientTimeout = 5 * time.Second
-
 	userAgent = "CEP-Finder/1.0"
 )
 
 var (
-	httpClient = &http.Client{
-		Timeout: httpClientTimeout,
-	}
+	httpClient = &http.Client{}
+
 	cepRegex = regexp.MustCompile(`^\d{8}$`)
 )
 
