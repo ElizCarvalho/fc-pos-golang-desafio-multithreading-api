@@ -26,10 +26,10 @@ type BrasilAPIResponse struct {
 
 // Response representa a resposta unificada de qualquer API
 type Response struct {
-	API     string // Nome da API que respondeu
-	CEP     string // CEP consultado
-	State   string // Estado
-	City    string // Cidade
-	Street  string // Logradouro/Rua
-	Message string // Mensagem de erro (vazio se sucesso)
+	API     string
+	CEP     string
+	State   string
+	City    string
+	Street  string
+	Message string
 }
